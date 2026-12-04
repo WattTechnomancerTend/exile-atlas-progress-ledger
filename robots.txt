@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://watttechnomancertend.github.io/exile-atlas-progress-ledger/sitemap.xml
