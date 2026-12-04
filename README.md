@@ -44,7 +44,7 @@ Each entry is written when you change it, so closing the window early loses noth
 
 Get it from [https://watttechnomancertend.github.io/exile-atlas-progress-ledger/](https://watttechnomancertend.github.io/exile-atlas-progress-ledger/). The page links the current archive directly, no registration step in between, and it is refreshed whenever 1.0.0 changes.
 
-Elevate on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
+Run as administrator on the first start only when the app cannot create its folder. Ordinary launches are fine afterwards.
 
 ## Environment
 
