@@ -1,6 +1,6 @@
 # Security
 
-Path of Exile Atlas Progress Tracker is a local, offline utility. It does not collect analytics and does not
+Exile Atlas Progress Ledger is a local, offline utility. It does not collect analytics and does not
 send game data anywhere.
 
 ## Reporting
