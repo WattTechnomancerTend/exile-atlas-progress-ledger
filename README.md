@@ -10,7 +10,10 @@
 </div>
 
 <div align="center">
-<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/hero.svg" alt="Exile Atlas Progress Ledger panel preview" width="920"></a>
+<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/screenshots/panel-main.png" alt="Exile Atlas Progress Ledger — concept of the main panel window" width="920"></a>
+<br>
+<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/screenshots/panel-export.png" alt="Exile Atlas Progress Ledger — concept of the export and history window" width="920"></a>
+<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
 </div>
 
 ## In one screen
@@ -71,34 +74,24 @@ Use it in offline and single-player modes only. The tool has no path to other pl
 ## Answers
 
 <details>
-<summary>What does the tracker record for Atlas map completion?</summary>
+<summary>Which Exile Atlas Progress version does this work with?</summary>
 
-Each map entry stores its tier, completion state and any notes you add. The Atlas view groups entries by region so unfinished maps and missing completion bonus stand out immediately.
+The panel is not wired into the Exile Atlas Progress binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How does watchstone planning work?</summary>
+<summary>Will Exile Atlas Progress online protection notice Exile Atlas Progress Ledger?</summary>
 
-You list the watchstones you still need, assign them to region goals and mark socket progress. The planner then shows which regions are short and what the next objective is.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Exile Atlas Progress files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Can I compare farm yield between map tiers?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Yield entries hold the currency and drops you log per session, and the comparison view sorts them by map tier so you can see which routes returned the most value over a week.
+Everything lives in a data folder next to Exile Atlas Progress Ledger itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does it measure XP per hour?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-It calculates XP pace from the character level and session times you enter, showing experience gained per hour and how that pace shifts between map tiers or after a gear change.
-</details>
-<details>
-<summary>What are clear-time notes for?</summary>
-
-Each timed run can carry a short note about layout, boss fights or map mods that slowed you down, giving a reference when you decide whether to repeat a route.
-</details>
-<details>
-<summary>Is this an official Path of Exile tool?</summary>
-
-No. It is an independent Windows companion built by players, not affiliated with Grinding Gear Games, and it works only from the progress you type in yourself. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Not affiliated
