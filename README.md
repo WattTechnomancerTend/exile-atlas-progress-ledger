@@ -10,10 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/screenshots/panel-main.png" alt="Exile Atlas Progress Ledger — concept of the main panel window" width="920"></a>
-<br>
-<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/screenshots/panel-export.png" alt="Exile Atlas Progress Ledger — concept of the export and history window" width="920"></a>
-<p><em>Concept interface renders, drawn for this page — not live screenshots of the app.</em></p>
+<a href="https://watttechnomancertend.github.io/exile-atlas-progress-ledger/"><img src="assets/hero.svg" alt="Exile Atlas Progress Ledger preview banner" width="920"></a>
 </div>
 
 ## In one screen
